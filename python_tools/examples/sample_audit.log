@@ -1,0 +1,4 @@
+{"event":"AUTH_SUCCESS","username":"shankar","virtual_ip":"10.8.0.10","timestamp":"1760000000"}
+{"event":"TUNNEL_DATA","username":"shankar","virtual_ip":"10.8.0.10","destination":"internal.app.local","destination_port":443,"decision":"ALLOW","rule":"allow_internal_https_app","timestamp":"1760000001"}
+{"event":"TUNNEL_DATA","username":"shankar","virtual_ip":"10.8.0.10","destination":"admin.console.local","destination_port":443,"decision":"DENY","rule":"deny_admin_console","timestamp":"1760000002"}
+{"event":"DISCONNECT","username":"shankar","timestamp":"1760000003"}

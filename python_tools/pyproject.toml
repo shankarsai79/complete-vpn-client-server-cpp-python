@@ -1,0 +1,9 @@
+[project]
+name = "mini-vpn-python-tools"
+version = "1.0.0"
+description = "Python automation tools for C++ VPN client-server lab"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

@@ -1,0 +1,5 @@
+# name|action|destination|port|reason
+allow_internal_https_app|ALLOW|internal.app.local|443|Allow HTTPS access to internal application
+allow_internal_api|ALLOW|internal.api.local|8443|Allow API access through VPN
+deny_admin_console|DENY|admin.console.local|443|Admin console access blocked by VPN policy
+default_internal_deny|DENY|ANY|0|Default deny policy
